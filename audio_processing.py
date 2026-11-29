@@ -1,13 +1,10 @@
 import numpy as np
 import scipy
 
-sampling_rate = 44100 # data points per second
-target_freq = 800 # target frequency
-
-# finds the peak (frequency) of the audio clip inputted
-def peak(audio_clip):
-    hz = np.fft.rfftfreq(len(audio_clip), 1 / sampling_rate)
-    spectrum = np.abs(np.fft.rfft(audio_clip))
+# finds the peak (frequency) of the audio clip that was input
+def peak(audio, target_freq, sampling_rate):
+    hz = np.fft.rfftfreq(len(audio), 1 / sampling_rate)
+    spectrum = np.abs(np.fft.rfft(audio))
     peak_index, prop = scipy.signal.find_peaks(spectrum, threshold = max(spectrum)/1.1)
     
     freq_peaks = []
@@ -20,7 +17,7 @@ def peak(audio_clip):
     return False  
 
 # divides the audio sample into 0.1 second clips
-def chop(audio):
+def chop(audio, target_freq, sampling_rate):
     n = int(sampling_rate/10)
     pieces = [audio[i:i + n] for i in range(0, len(audio), n)]
     # plt.plot(pieces[0])
@@ -28,7 +25,7 @@ def chop(audio):
     outputs = []
     
     for piece in pieces:
-            outputs.append(peak(piece))
+            outputs.append(peak(piece, target_freq, sampling_rate))
     return outputs
 
 # groups together consecutive audio segments and classifies them as beeps or silences
