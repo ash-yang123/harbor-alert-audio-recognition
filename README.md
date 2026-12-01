@@ -7,12 +7,12 @@ Harbor Alert Audio Recognition is a project that uses audio processing to identi
 
 ## How it Works
 
-This program processes a WAV file through a couple of different steps:
+This program processes a WAV file through several different steps:
 
 1. Opens a WAV file and converts the audio file into a NumPy array.
 2. Identifies peaks (frequencies) of segments from the array using the Fast Fourier Transform (FFT) algorithm within a 5% accuracy.
-3. Classifies each 0.1 second segment as silence or the target frequency
-4. Groups together consecutive segments with the same classification (blast or silence).  
+3. Classifies each 0.1 second segment as silence or the target frequency.
+4. Groups consecutive segments together with the same classification (blast or silence).  
 5. Looks at the sequence and then determines whether or not a programmed pattern was detected.
 
 ## Recognized Signal Patterns
@@ -25,7 +25,7 @@ This program processes a WAV file through a couple of different steps:
 
 ## Files
 
-- **main.py**: Starts an audio stream and runs chunks through the audio recognition pipeline (audio_processing.py)
+- **main.py**: Starts an audio stream and runs chunks through the audio recognition pipeline (audio_processing.py).
 - **processing_audio_files.py**: Reads a WAV recording and runs it through the audio recognition pipeline (audio_processing.py).
 - **synthetic_audio.py**: Creates synthetic audio with adjustable frequency, gap or no gap, repeats, and time of blasts.
 - **audio_processing.py**: Has peak finding, segmentation, and classification of blasts functions.
