@@ -7,13 +7,10 @@ Harbor Alert Audio Recognition is a project that uses audio processing to identi
 
 ## How it Works
 
-This program processes a WAV file through several different steps:
-
-1. Opens a WAV file and converts the audio file into a NumPy array.
-2. Identifies peaks (frequencies) of segments from the array using the Fast Fourier Transform (FFT) algorithm within a 5% accuracy.
-3. Classifies each 0.1 second segment as silence or the target frequency.
-4. Groups consecutive segments together with the same classification (blast or silence).  
-5. Looks at the sequence and then determines whether or not a programmed pattern was detected.
+1. Identifies peaks (frequencies) of segments from the array using the Fast Fourier Transform (FFT) algorithm within a 5% accuracy.
+2. Classifies each 0.1 second segment as silence or the target frequency.
+3. Groups consecutive segments together with the same classification (blast or silence).  
+4. Looks at the sequence and then determines whether or not a programmed pattern was detected.
 
 ## Recognized Signal Patterns
 
