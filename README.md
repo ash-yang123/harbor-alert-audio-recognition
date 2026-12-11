@@ -15,13 +15,9 @@ cd harbor-alert-audio-recognition
 
 pip install -r requirements.txt
 
-**Running the Programs**
+**Running the Program**
 
 python3 main.py
-
-python3 processing_audio_files.py
-
-python3 synthetic_audio_files.py
 
 ## How it Works
 
