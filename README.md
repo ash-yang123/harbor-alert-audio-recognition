@@ -5,6 +5,18 @@
 
 Harbor Alert Audio Recognition is a project that uses audio processing to identify and classify different harbor alert signals for the RoboBoat competition. The goal is to identify various frequencies and specific patterns and determine which alert they represent.
 
+## Setup and Usage
+
+**Installation**
+git clone https://github.com/ash-yang123/harbor-alert-audio-recognition.git
+cd harbor-alert-audio-recognition
+pip install -r requirements.txt
+
+**Running the Programs**
+python3 main.py
+python3 processing_audio_files.py
+python3 synthetic_audio_files.py
+
 ## How it Works
 
 1. Identifies peaks (frequencies) of segments from the array using the Fast Fourier Transform (FFT) algorithm within a 5% accuracy.
