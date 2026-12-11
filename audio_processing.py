@@ -72,13 +72,8 @@ def type_of_blast(outputs):
 # recognizes whether or not the pattern was detected and which one
 def interpret_blasts(events):
     for i in range(len(events)):
-        if events[i] == '0.5 sec beep':
-            if events[i + 1] == '0.5 sec silence':
-                if events[i + 2] == '0.5 sec beep':
-                    if events[i + 3] == '2 sec silence':
-                        return 'two blast signal'
-        elif events[i] == '1 sec beep':
-            if events[i + 1] == '2 sec silence':
-                if events[i - 1] == '2 sec silence':
-                    return '1 blast signal'
+        if events[i:i+4] == ['0.5 sec beep', '0.5 sec silence', '0.5 sec beep', '2 sec silence']:
+            return '2 blast signal'
+        elif events[i:i+2] == ['1 sec beep', '2 sec silence']:
+            return '1 blast signal'
 
