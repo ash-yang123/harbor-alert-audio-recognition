@@ -1,5 +1,5 @@
-NumPy
-SciPy
-Matplotlib #optional if you don't want to plot the audio to visualize
+numpy
+scipy
+matplotlib
+sounddevice
 
-pip install numpy scipy matplotlib
