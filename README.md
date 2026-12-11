@@ -3,7 +3,7 @@
 
 ## Overview 
 
-Harbor Alert Audio Recognition is a project that uses audio processing to identify and classify different harbor alert signals for the RoboBoat competition. The goal is to identify various frequencies and specific patterns and determine which alert they represent. 
+Harbor Alert Audio Recognition is a project that uses audio processing to identify and classify different harbor alert signals for the RoboBoat competition. The goal is to identify various frequencies and specific patterns and determine which alert they represent.
 
 ## How it Works
 
@@ -26,6 +26,12 @@ Harbor Alert Audio Recognition is a project that uses audio processing to identi
 - **processing_audio_files.py**: Reads a WAV recording and runs it through the audio recognition pipeline (audio_processing.py).
 - **synthetic_audio.py**: Creates synthetic audio with adjustable frequency, gap or no gap, repeats, and time of blasts.
 - **audio_processing.py**: Has peak finding, segmentation, and classification of blasts functions.
+
+## Potential Improvements and Next Steps
+
+- Improving the recognition of multiple consecutive alert signals
+- Adjusting timing tolerances based on real-world testing
+- Testing on water with wind and more background noise
 
 
 
