@@ -1,8 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-sampling_rate = 44100 # data points per second
-target_freq = 800 # target frequency
+from config import target_freq, sampling_rate
 
 # creates a synthetic sound with gaussian noise
 def sound(freq, gap, num_repeats, blast_time): # gap is whether or not there is a 0.5 second silence between the two beeps
