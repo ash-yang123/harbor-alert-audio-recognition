@@ -8,6 +8,7 @@ Harbor Alert Audio Recognition is a project that uses audio processing to identi
 ## Setup and Usage
 
 **Installation**
+
 git clone https://github.com/ash-yang123/harbor-alert-audio-recognition.git
 
 cd harbor-alert-audio-recognition
