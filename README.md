@@ -9,12 +9,16 @@ Harbor Alert Audio Recognition is a project that uses audio processing to identi
 
 **Installation**
 git clone https://github.com/ash-yang123/harbor-alert-audio-recognition.git
+
 cd harbor-alert-audio-recognition
+
 pip install -r requirements.txt
 
 **Running the Programs**
 python3 main.py
+
 python3 processing_audio_files.py
+
 python3 synthetic_audio_files.py
 
 ## How it Works
