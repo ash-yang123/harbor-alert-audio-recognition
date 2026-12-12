@@ -20,8 +20,7 @@ def peak(audio, target_freq, sampling_rate):
 def chop(audio, target_freq, sampling_rate):
     n = int(sampling_rate/10)
     pieces = [audio[i:i + n] for i in range(0, len(audio), n)]
-    # plt.plot(pieces[0])
-    # plt.show()
+    
     outputs = []
     
     for piece in pieces:
